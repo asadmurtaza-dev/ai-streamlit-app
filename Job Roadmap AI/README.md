@@ -1,6 +1,6 @@
 🧠 Job Roadmap AI
 
-Job Roadmap AI is an intelligent web app built with **Streamlit** and **LangChain** that analyzes any job description and generates:
+Job Roadmap AI is an intelligent web app built with **Streamlit** and **LangChain(Parallel CHain)**that analyzes any job description and generates:
 - A Career Roadmap
 - A list of Key Skills & Technologies
 - Interview Questions for preparation
