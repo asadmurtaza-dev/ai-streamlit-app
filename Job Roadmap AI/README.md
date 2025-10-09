@@ -25,7 +25,7 @@ It integrates multiple AI models (Gemini, HuggingFace, and OpenAI-compatible LLa
   - LLaMA 3.3 70B (via `langchain_openai`)
 Environment Management:python-dotenv
 
-📂 Project Structure
+## 📂 Project Structure
 
 Job-Roadmap-AI/
 │
