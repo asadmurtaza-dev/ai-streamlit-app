@@ -69,7 +69,7 @@ User Input (Job Description)
 
 ## 🧠 App Preview
 
-"D:\OneDrive\Documents\Pictures\Screenshots 1\Screenshot 2025-10-09 111940.png"
+![App Preview](https://github.com/asadmurtaza-dev/ai-streamlit-app/blob/main/Job%20Roadmap%20AI/assets/Screenshot%202025-10-09%20111940.png)
 
 * 📝 User pastes a **job description**
 * ⚙️ App generates roadmap, skills, and questions in seconds
