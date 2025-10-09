@@ -82,8 +82,7 @@ User Input (Job Description)
 1. **Clone this repository**
 
    ```bash
-   git clone https://github.com/yourusername/job-roadmap-ai.git
-   cd job-roadmap-ai
+   git clone(https://github.com/asadmurtaza-dev/ai-streamlit-app/blob/main/Job%20Roadmap%20A)
    ```
 
 2. **Create and activate a virtual environment**
