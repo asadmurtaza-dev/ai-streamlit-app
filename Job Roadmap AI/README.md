@@ -69,9 +69,7 @@ User Input (Job Description)
 
 ## 🧠 App Preview
 
-Here’s what your app looks like in action 👇
-
-![App Preview]("D:\OneDrive\Documents\Pictures\Screenshots 1\Screenshot 2025-10-09 111940.png")
+"D:\OneDrive\Documents\Pictures\Screenshots 1\Screenshot 2025-10-09 111940.png"
 
 * 📝 User pastes a **job description**
 * ⚙️ App generates roadmap, skills, and questions in seconds
@@ -153,6 +151,3 @@ We are looking for a Frontend Developer experienced in React, JavaScript, and UI
   3. What are React Hooks?
 
 ---
-
-Would you like me to **generate a realistic preview image (app_preview.png)** for your `README` that looks like a running Streamlit app UI?
-I can make it match your theme and layout.
